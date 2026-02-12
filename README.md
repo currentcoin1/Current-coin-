@@ -2,7 +2,7 @@
 
 CURRENT COIN is a community-driven digital token on the TON blockchain, designed for rewards, airdrops, and future utilities.
 
-![CURRENT COIN Logo](https://i.ibb.co/8DpNxJzG/In-Shot-20250717-224636597.png)
+![CURRENT COIN Logo](https://i.ibb.co/QVG2PN8/QVG2PN8.pn)
 
 ## Token Details
 - **Token Name:** CURRENT COIN
